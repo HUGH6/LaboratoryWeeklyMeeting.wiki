@@ -4,10 +4,12 @@
 * 主要阅读的方向为software evolution、architectural change和architecture recovery
 * 阅读的文献主要侧重于软件项目演化过程中系统架构变更和偏移的研究，以及目前流行的architecture recovery技术的研究
 * 论文列表
-* EVA: A Tool for Visualizing Software Architectural Evolution
-* A Comparative Analysis of Software Architecture Recovery Techniques
-* Enhancing Architectural Recovery Using Concerns
-* An Empirical Study of Architectural Change in Open-Source Software Systems
+    * Nam D, Lee Y K, Medvidovic N. Eva: A tool for visualizing software architectural evolution[C]//Proceedings of the 40th International Conference on Software Engineering: Companion Proceeedings. 2018: 53-56.
+    * Garcia J, Ivkovic I, Medvidovic N. A comparative analysis of software architecture recovery techniques[C]//2013 28th IEEE/ACM International Conference on Automated Software Engineering (ASE). IEEE, 2013: 486-496.
+    * Garcia J, Popescu D, Mattmann C, et al. Enhancing architectural recovery using concerns[C]//2011 26th IEEE/ACM International Conference on Automated Software Engineering (ASE 2011). IEEE, 2011: 552-555.
+    * Le D M, Behnamghader P, Garcia J, et al. An empirical study of architectural change in open-source software systems[C]//2015 IEEE/ACM 12th Working Conference on Mining Software Repositories. IEEE, 2015: 235-245.
+
+---
 
 工作周报：5/17-5/23
 

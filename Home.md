@@ -1,3 +1,14 @@
+工作周报：5/24-5/30
+
+* 阅读近几年ASE等相关会议期刊上的关于软件演化相关的论文
+* 主要阅读的方向为software evolution、architectural change和architecture recovery
+* 阅读的文献主要侧重于软件项目演化过程中系统架构变更和偏移的研究，以及目前流行的architecture recovery技术的研究
+* 论文列表
+* EVA: A Tool for Visualizing Software Architectural Evolution
+* A Comparative Analysis of Software Architecture Recovery Techniques
+* Enhancing Architectural Recovery Using Concerns
+* An Empirical Study of Architectural Change in Open-Source Software Systems
+
 工作周报：5/17-5/23
 
 上周的主要工作是阅读国内相关期刊论文，主要是软件学报、计算机学报和计算机研究与发展等期刊，了解近5年国内同行在软件演化、微服务、软件质量等相关领域的主要工作内容。

@@ -9,6 +9,10 @@
     * Garcia J, Popescu D, Mattmann C, et al. Enhancing architectural recovery using concerns[C]//2011 26th IEEE/ACM International Conference on Automated Software Engineering (ASE 2011). IEEE, 2011: 552-555.
     * Le D M, Behnamghader P, Garcia J, et al. An empirical study of architectural change in open-source software systems[C]//2015 IEEE/ACM 12th Working Conference on Mining Software Repositories. IEEE, 2015: 235-245.
 
+
+下周计划
+* 深入架构演化，架构恢复方向，阅读相关领域论文
+* 明确后续具体的研究方向
 ---
 
 工作周报：5/17-5/23
